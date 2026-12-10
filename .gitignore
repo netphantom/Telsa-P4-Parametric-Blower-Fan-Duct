@@ -1,0 +1,6 @@
+# OpenSCAD / slicer temporary output
+*.gcode
+*.bgcode
+*.bak
+*~
+.DS_Store
